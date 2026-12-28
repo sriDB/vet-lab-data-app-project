@@ -1,0 +1,8 @@
+# the database is rebuilt with: python -m vetlab.build_db
+data/*.duckdb
+data/*.duckdb.wal
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
